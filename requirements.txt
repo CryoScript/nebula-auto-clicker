@@ -1,0 +1,5 @@
+customtkinter>=5.2.2
+pynput>=1.7.7
+opencv-python>=4.9.0
+numpy>=1.26.0
+mss>=9.0.1
